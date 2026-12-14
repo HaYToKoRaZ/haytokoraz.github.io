@@ -1,5 +1,5 @@
 // HaYTo Portfolio - Service Worker for Offline & High Performance Caching
-const CACHE_NAME = 'hayto-portfolio-cache-v1.7.7';
+const CACHE_NAME = 'hayto-portfolio-cache-v1.7.8';
 
 const ASSETS_TO_CACHE = [
     './',
@@ -38,6 +38,8 @@ const ASSETS_TO_CACHE = [
     './assets/pc_icon.png',
     './assets/wattcost.png',
     './assets/diskhay.png',
+    './assets/calibring.svg',
+    './assets/printer3d.svg',
     './assets/pc_icon_192.png',
     './assets/pc_icon_512.png',
     './assets/apple-touch-icon.png',
