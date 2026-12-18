@@ -176,7 +176,7 @@
             {
               "@type": "SoftwareApplication",
               "position": 13,
-              "name": "FilamentTest",
+              "name": "Filament Fiyat Karşılaştırma",
               "applicationCategory": "WebApplication",
               "operatingSystem": "Web",
               "url": "https://filamenttest.tr/",
@@ -216,7 +216,7 @@
             {
               "@type": "SoftwareApplication",
               "position": 17,
-              "name": "3D Yazıcı Karşılaştırma",
+              "name": "3D Yazıcı Fiyat Karşılaştırma",
               "applicationCategory": "WebApplication",
               "operatingSystem": "Web",
               "url": "https://filamenttest.tr/yazicilar",
@@ -406,16 +406,24 @@
             gap: 10px;
         }
 
+        .tools-3d-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+        }
+
         @media (max-width: 1200px) {
             .projects-grid,
-            .pc-projects-grid {
+            .pc-projects-grid,
+            .tools-3d-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
         }
 
         @media (max-width: 650px) {
             .projects-grid,
-            .pc-projects-grid {
+            .pc-projects-grid,
+            .tools-3d-grid {
                 grid-template-columns: 1fr;
             }
         }
@@ -941,19 +949,37 @@
                         <img src="assets/filament.svg" width="20" height="20" class="main-icon" alt="3D Yazıcı Araçları">
                         <span data-i18n="category_3d">3D Yazıcı Araçları</span>
                     </h2>
-                    <div class="projects-grid">
-                        <!-- FilamentTest -->
+                    <div class="tools-3d-grid">
+                        <!-- Filament Fiyat Karşılaştırma -->
                         <div class="project-card">
                             <div class="card-header">
-                                <div class="card-icon"><img src="assets/filament.svg" width="32" height="32" alt="FilamentTest"></div>
-                                <h3 class="card-title" data-i18n="filament_title">FilamentTest</h3>
+                                <div class="card-icon"><img src="assets/filament.svg" width="32" height="32" alt="Filament Fiyat Karşılaştırma"></div>
+                                <h3 class="card-title" data-i18n="filament_title">Filament Fiyat Karşılaştırma</h3>
                             </div>
                             <div style="font-size: 10px; color: #3f3f3f; line-height: 1.3; margin: 5px 0; flex: 1;" data-i18n="filament_desc">
                                 80+ Türkiye 3D satıcısında PLA, PETG, ABS, ASA ve TPU filament fiyatlarını TL/kg birim maliyetiyle karşılaştıran ve bağımsız baskı testlerini sunan web aracı.
                             </div>
                             <div class="card-footer">
                                 <div class="store-links">
-                                    <a href="https://filamenttest.tr/" target="_blank" class="store-btn" title="FilamentTest.tr Web Sitesi">
+                                    <a href="https://filamenttest.tr/" target="_blank" class="store-btn" title="Filament Fiyat Karşılaştırma (FilamentTest.tr)">
+                                        <img src="assets/world_icon.png" width="14" height="14" alt="Web Site"> <span data-i18n="btn_website">Web Sitesi</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3D Yazıcı Fiyat Karşılaştırma -->
+                        <div class="project-card">
+                            <div class="card-header">
+                                <div class="card-icon"><img src="assets/yazicilar.svg" width="32" height="32" alt="3D Yazıcı Fiyat Karşılaştırma"></div>
+                                <h3 class="card-title" data-i18n="yazicilar_title">3D Yazıcı Fiyat Karşılaştırma</h3>
+                            </div>
+                            <div style="font-size: 10px; color: #3f3f3f; line-height: 1.3; margin: 5px 0; flex: 1;" data-i18n="yazicilar_desc">
+                                Bambu Lab, Creality, Elegoo, Anycubic, Flashforge ve Snapmaker 3D yazıcı fiyatlarını Türkiye resmi distribütör ve yetkili satıcılarında canlı stok ve yan yana karşılaştırmayla inceleyen web aracı.
+                            </div>
+                            <div class="card-footer">
+                                <div class="store-links">
+                                    <a href="https://filamenttest.tr/yazicilar" target="_blank" class="store-btn" title="3D Yazıcı Fiyat Karşılaştırma Web Sitesi">
                                         <img src="assets/world_icon.png" width="14" height="14" alt="Web Site"> <span data-i18n="btn_website">Web Sitesi</span>
                                     </a>
                                 </div>
@@ -1008,24 +1034,6 @@
                             <div class="card-footer">
                                 <div class="store-links">
                                     <a href="https://filamenttest.tr/stl-bolucu/" target="_blank" class="store-btn" title="3D STL Bölücü Web Sitesi">
-                                        <img src="assets/world_icon.png" width="14" height="14" alt="Web Site"> <span data-i18n="btn_website">Web Sitesi</span>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 3D Yazıcı Karşılaştırma -->
-                        <div class="project-card">
-                            <div class="card-header">
-                                <div class="card-icon"><img src="assets/yazicilar.svg" width="32" height="32" alt="3D Yazıcı Karşılaştırma"></div>
-                                <h3 class="card-title" data-i18n="yazicilar_title">3D Yazıcı Karşılaştırma</h3>
-                            </div>
-                            <div style="font-size: 10px; color: #3f3f3f; line-height: 1.3; margin: 5px 0; flex: 1;" data-i18n="yazicilar_desc">
-                                Bambu Lab, Creality, Elegoo, Anycubic, Flashforge ve Snapmaker 3D yazıcı fiyatlarını Türkiye resmi distribütör ve yetkili satıcılarında canlı stok ve yan yana karşılaştırmayla inceleyen web aracı.
-                            </div>
-                            <div class="card-footer">
-                                <div class="store-links">
-                                    <a href="https://filamenttest.tr/yazicilar" target="_blank" class="store-btn" title="3D Yazıcı Karşılaştırma Web Sitesi">
                                         <img src="assets/world_icon.png" width="14" height="14" alt="Web Site"> <span data-i18n="btn_website">Web Sitesi</span>
                                     </a>
                                 </div>
@@ -1103,7 +1111,7 @@
                 <button class="classic-btn" style="padding: 1px 4px; font-size: 9px; font-weight: bold;" onclick="setLanguage('en')">EN</button>
             </div>
             <span style="font-weight: bold; border-right: 1px solid var(--win98-dark-grey); padding-right: 5px; margin-right: 5px;">RECORDS: 20</span>
-            <span style="font-size: 10px; font-weight: bold; color: #333; border-right: 1px solid var(--win98-dark-grey); padding-right: 5px; margin-right: 5px;">v1.7.9</span>
+            <span style="font-size: 10px; font-weight: bold; color: #333; border-right: 1px solid var(--win98-dark-grey); padding-right: 5px; margin-right: 5px;">v1.8.0</span>
             <img src="assets/speaker_icon.png" width="16" height="16" alt="Ses Kontrolü">
             <span id="clock">00:00</span>
         </div>
