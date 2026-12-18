@@ -29,6 +29,13 @@ HaYTo Portfolio is a retro Windows 98 styled personal website and project index 
 - [WattCost](https://haytokoraz.github.io/WattCost/): Driverless Windows telemetry suite computing live wall power (Watts) and electricity cost from hardware sensors, with in-game RTSS overlay, smart power plan switching, and refresh-rate automation.
 - [DiskHaY](https://haytokoraz.github.io/DiskHaY/): GPU-accelerated interactive disk space visualizer and cleaner built with Rust and GPUI, featuring allocation-aware treemap/details views and safe staged cleanup for Windows and Linux.
 
+## 3D Printer Tools (FilamentTest.tr)
+- [FilamentTest](https://filamenttest.tr/): Live TRY/kg filament price comparison across 80+ Turkish 3D printing stores with independent print test results.
+- [Shadow Lamp Studio](https://filamenttest.tr/golge-lambasi/): Offline browser-based 3D Shadow Lamp design studio with STL, 3MF, and SVG export.
+- [CalibRing](https://filamenttest.tr/calibring/): XY Contour & Hole Compensation calibration studio for Orca Slicer and Bambu Studio.
+- [3D STL Splitter](https://filamenttest.tr/stl-bolucu/): Browser-based 3D STL model splitter with X/Y/Z angled cuts, build-plate auto-splitting, dowel pins, and ZIP export.
+- [3D Printer Comparison](https://filamenttest.tr/yazicilar): Live Turkish 3D printer price and side-by-side spec comparison across official distributors for Bambu Lab, Creality, Elegoo, Anycubic, Flashforge, and Snapmaker.
+
 ## Author Profiles & Social
 - [GitHub Profile](https://github.com/HaYToKoRaZ): Open-source repositories and development projects by HaYToKoRaZ.
 - [X (Twitter) Profile](https://x.com/HaYTo): Official X account of HaYTo.
